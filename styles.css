@@ -1,0 +1,263 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+nav {
+    background: rgb(236, 124, 71);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 42px;
+    font-weight: 600;
+    padding: 15px 10px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 25px;
+    padding: 15px 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background: white;
+    color: red;
+    scale: 1.1;
+    padding: 8px 17px;
+    border-radius: 5px;
+}
+
+.hero-section {
+    width: 100%;
+    height: 90vh;
+    background: rgb(253, 184, 152);
+    display: flex;
+    justify-content: space-between;
+}
+
+.hero-content {
+    margin: 15% 5%;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 1s ease forwards;
+    animation-delay: 0.3s;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+}
+
+.hero-content p {
+    font-size: 2rem;
+    margin: 18px 7px;
+}
+
+.hero-content .btn {
+    background: rgb(236, 124, 71);
+    color: white;
+    padding: 15px 20px;
+    font-size: 28px;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.hero-content .btn:hover {
+    background: rgb(209, 96, 3);
+}
+
+.dish-trailer {
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    border: 6px solid rgb(209, 96, 3);
+    background-color: white;
+    margin: 5% 3%;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 1s ease forwards;
+    animation-delay: 0.6s;
+}
+
+.dish-container {
+    width: 100%;
+    height: 130vh;
+}
+
+.dish-container h2 {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 40px;
+    font-size: 44px;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 1s ease forwards;
+    animation-delay: 0.9s;
+}
+
+.dish-content, .dish-content-2 {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.dish-content .card,
+.dish-content-2 .card {
+    background: red;
+    border-radius: 20px;
+    box-shadow: 0 25px 35px rgba(0, 0, 0, 0.1);
+    width: 420px;
+    height: 400px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+
+    /* animation */
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 1s ease forwards;
+}
+
+/* 1st row cards */
+.dish-content .card:nth-child(1) { animation-delay: 1.2s; }
+.dish-content .card:nth-child(2) { animation-delay: 1.5s; }
+.dish-content .card:nth-child(3) { animation-delay: 1.8s; }
+
+/* 2nd row cards */
+.dish-content-2 .card:nth-child(1) { animation-delay: 2.1s; }
+.dish-content-2 .card:nth-child(2) { animation-delay: 2.4s; }
+.dish-content-2 .card:nth-child(3) { animation-delay: 2.7s; }
+
+.dish-content .card img,
+.dish-content-2 .card img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+}
+
+.dish-content .card h3,
+.dish-content-2 .card h3 {
+    font-size: 1.5rem;
+    text-align: center;
+    color: white;
+}
+
+/* Keyframes for fade-in */
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.menu .dishes{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 200vh;
+    background-color: white;
+}
+
+.dishes-1{
+    background-color: white;
+    width: 700px;
+    height: 1450px;
+    margin: 10px;
+    margin-left: 60px;
+}
+
+.dishes-1 .dish .card{
+    width: 430px;
+    height: 340px;
+    background-color: #f5c2a0;
+    margin: 20px 90px;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 1s ease forwards;
+}
+
+.dishes-1 .dish .card img{
+    width: 380px;
+    height: 230px;
+    margin: 10px 25px;
+}
+
+.dishes-1 .dish .card h3{
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.dishes-1 .dish .card p{
+    font-size: 1rem;
+    display: flex;
+    justify-content: center;
+    margin-top: 5px;
+}
+
+
+
+
+.dishes-2{
+    background-color: white;
+    width: 700px;
+    height: 1450px;
+    margin: 10px;
+    margin-right: 50px;
+}
+
+.dishes-2 .dish-2 .card-2{
+    width: 430px;
+    height: 340px;
+    background-color: #f5c2a0;
+    margin: 20px 90px;
+     opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 1s ease forwards;
+}
+
+  .dishes-2 .dish-2 .card-2 img{
+    width: 380px;
+    height: 230px;
+    margin: 10px 25px;
+}
+
+
+.dishes-2 .dish-2 .card-2 h3{
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.dishes-2 .dish-2 .card-2 p{
+    font-size: 1rem;
+    display: flex;
+    justify-content: center;
+    margin-top: 5px;
+}
+
+
+ 

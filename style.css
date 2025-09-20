@@ -1,0 +1,627 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+html, body{
+    height: 100%;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.hero-section,
+.dish-container {
+    flex: 1 0 auto; /* flex grow & shrink, auto height */
+}
+
+
+
+
+nav{
+    background: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    color: white;
+    font-size: 42px;
+    font-weight: 600;
+    padding: 15px 10px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 25px;
+    padding: 15px 25px;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover{
+    background: #FF7A00;
+    color: white;
+    scale: 1.1;
+    padding: 8px 17px;
+    border-radius: 5px;
+}
+
+.hero-section{
+    width: 100%;
+    height: auto;
+    min-height: 90vh;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.hero-content{
+    margin: 15% 5%;
+}
+
+.hero-content h1{
+    font-size: 3rem;
+}
+
+.hero-content p{
+    font-size: 1.5rem;
+    margin: 18px 7px;
+}
+
+
+.hero-content .btn{
+    background: #FF7A00;
+    color: white;
+    padding: 15px 20px;
+    font-size: 28px;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s ease;
+    cursor: pointer;   
+}
+
+.hero-content .btn:hover{
+    background: rgb(233, 112, 14);
+}
+
+.dish-trailer{
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    border: 6px solid rgb(209, 96, 3);
+    background-color: white;
+    margin: 5% 3%;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 1s ease forwards;
+    animation-delay: 0.6s;
+}
+
+.dish-trailer video{
+    width: 590px;
+    height: 590px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.dish-container{
+    width: 100%;
+    height: auto;
+    min-height: 135vh;
+    background-color: #faebeb;
+}
+
+.dish-container h2{
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+    font-size: 44px;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 1s ease forwards;
+    animation-delay: 0.9s;
+}
+
+.dish-content{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+    
+}
+
+
+.dish-content .card{
+    background: rgb(236, 139, 74);
+    border-radius: 20px;
+    box-shadow: 0 25px 35px rgba(0, 0, 0, 0.1);
+    width: 420px;
+    height: 400px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 1s ease forwards;
+}
+
+
+
+.dish-content .card img{
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+}
+
+.dish-content .card h3{
+    font-size: 1.5rem;
+    text-align: center;
+    color: white;
+}
+
+
+
+
+.dish-content-2{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.dish-content-2 .card{
+    background: rgb(236, 139, 74);
+    border-radius: 20px;
+    box-shadow: 0 25px 35px rgba(0, 0, 0, 0.1);
+    width: 420px;
+    height: 400px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 1s ease forwards;
+}
+
+.dish-content-2 .card img{
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+}
+
+.dish-content-2 .card h3{
+    font-size: 1.5rem;
+    color: white;
+    text-align: center;
+}
+
+.dish-content .card:nth-child(1) {animation-delay: 1.2s;}
+.dish-content .card:nth-child(2) {animation-delay: 1.5s;}
+.dish-content .card:nth-child(3) {animation-delay: 1.8s;}
+
+.dish-content-2 .card:nth-child(1) {animation-delay: 2.1s;}
+.dish-content-2 .card:nth-child(2) {animation-delay: 2.4s;}
+.dish-content-2 .card:nth-child(3) {animation-delay: 2.7s;}
+
+
+.menu{
+    width: 100%;
+    padding: 60px 20px;
+}
+
+.menu h2{
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: black;
+}
+
+.dishes{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.dish-card{
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0, 0, 0.08);
+    overflow: hidden;
+    transition: trasition 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dish-card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.dish-card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.dish-info{
+    padding: 20px;
+    text-align: center;
+}
+
+.dish-info h3{
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.dish-info p{
+    font-size: 1rem;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.dish-info .price{
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #FF7A00;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.dish-info button{
+    background: #FF7A00;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.dish-info button:hover{
+    background: #e76800;
+}
+
+.about{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 82px;
+}
+
+.about-content{
+    flex: 1;
+    font-size: 22px;
+}
+
+.about-content h1{
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 50px;
+}
+
+.about-content p{
+    margin-left: 10px;
+    font-size: 28px;
+    text-align: center;
+}
+
+.about-image{
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+.about img{
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    border: 5px solid salmon;
+}
+    
+.contact h2{
+    color: black;
+    font-size: 30px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.contact form{
+    max-width: 500px;
+    height: 250px;
+    margin: 0 auto 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact form input, .contact form textarea{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+.contact form button{
+    padding: 10px;
+    background: rgb(240, 171, 44);
+    color: #333;
+    font-size: 18px;
+    font-weight: 600;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact form button:hover{
+    background-color: orange;
+}
+
+.contact-information p{
+    display: flex;
+    justify-content: center;
+    font-size: 26px;
+    height: 50px;
+}
+
+footer{
+    text-align: center;
+    padding: 25px;
+    background: black;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 450;
+    margin-top: auto;
+    flex-shrink: 0;
+}
+
+@keyframes fadeInUp{
+    
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+.card{
+    animation: fadeInUp 1s ease forwards;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+
+}
+
+.card-2{
+    animation: fadeInUp 1s ease forwards;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+}
+
+@media (max-width:992px){
+    .hero-section{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .hero-content{
+        margin: 30px 0;
+    }
+
+
+
+    .dish-trailer{
+        width: 400px;
+        height: 400px;
+    }
+
+    .dish-trailer video{
+        width: 390px;
+        height: 390px;
+    }
+
+    .dish-content .card,
+    .dish-content-2 .card{
+       width: 90%;
+       height: auto;
+       margin-bottom: 20px;
+    }
+
+    .dishes{
+        grid-template-columns: 1fr;
+    } 
+
+    .about{
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .about img{
+        width: 350px;
+        height: 350px;
+    }
+
+    .dishes-1, .dishes-2{
+        width: 100%;
+        margin: 10px auto;
+    }
+
+    nav ul{
+        gap: 15px;
+    }
+
+    nav ul li a{
+        font-size: 18px;
+    }
+}
+
+@media (max-width:768px){
+    .logo{
+        font-size: 28px;
+    }
+
+    nav{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul{
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px 0;
+    }
+
+    .hero-content h1{
+        font-size: 2rem;
+    }
+
+    .hero-content p{
+        font-size: 1.12rem;
+    }
+
+
+
+    .hero-content .btn{
+        font-size: 20px;
+        padding: 10px 15px;
+    }
+
+    .dish-trailer{
+        width: 390px;
+        height: 390px;
+    }
+
+    .dish-trailer video{
+        width: 380px;
+        height: 380px;
+    }
+
+    .dish-content .dish-content-2{
+        gap: 20px;
+    }
+
+    .dish-content .card, .dish-content-2 .card{
+        width: 90%;
+        height: auto;
+    }
+
+    .menu h2{
+        font-size: 2rem;
+    }
+    
+    .dish-info h3{
+        font-size: 1.2rem;
+    }
+
+    .dish-info p{
+        font-size: 0.9rem;
+    }
+
+    .about img{
+        width: 250px;
+        height: 250px;
+    }
+
+    .about-content h1{
+        font-size: 32px;
+    }
+
+    .about-content p{
+        font-size: 20px;
+    }
+
+    .contact form{
+        width: 90%;
+    }
+
+    footer{
+        font-size: 1rem;
+        padding: 15px;
+    }
+}
+
+@media (max-width:480px){
+    .hero-content h1{
+        font-size: 1.14rem;
+    }
+
+    .hero-content p{
+        font-size: 1.10rem;
+    }
+
+    
+
+    .hero-content .btn{
+        font-size: 16px;
+        padding: 8px 12px;
+    }
+
+    .dish-trailer{
+        width: 380px;
+        height: 380px;
+    }
+
+    .dish-trailer video{
+        width: 370px;
+        height: 370px;
+    }
+
+    .about img{
+        width: 200px;
+        height: 200px;
+    }
+
+    .about-content h1{
+        font-size: 26px;
+    }
+
+    .about-content p{
+        font-size: 16px;
+    }
+
+    .contact form input, .contact form textarea{
+        font-size: 16px;
+        padding: 8px;
+    }
+
+    .contact form button{
+        font-size: 16px;
+        padding: 8px;
+    }
+}
+
